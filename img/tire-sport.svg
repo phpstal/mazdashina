@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420">
+  <rect width="640" height="420" fill="#3a2414"/>
+  <g transform="translate(70 40)">
+    <ellipse cx="160" cy="170" rx="145" ry="145" fill="#1a100b" stroke="#ca9e07" stroke-width="8"/>
+    <ellipse cx="160" cy="170" rx="112" ry="112" fill="none" stroke="#6e5310" stroke-width="16" stroke-dasharray="10 8"/>
+    <circle cx="160" cy="170" r="62" fill="#2c2118" stroke="#ca9e07" stroke-width="6"/>
+    <circle cx="160" cy="170" r="18" fill="#ca9e07"/>
+    <g stroke="#e7c56a" stroke-width="5" stroke-linecap="round">
+      <path d="M160 118 v28 M160 194 v28 M108 170 h28 M184 170 h28"/>
+    </g>
+    <text x="160" y="176" text-anchor="middle" font-family="Trebuchet MS, sans-serif" font-size="13" fill="#301909" font-weight="700">R18</text>
+  </g>
+  <g transform="translate(300 70)">
+    <rect x="0" y="40" width="250" height="150" rx="16" fill="#24160e" stroke="#ca9e07" stroke-width="3"/>
+    <path d="M20 70 h210 M20 100 h210 M20 130 h150" stroke="#ca9e07" stroke-width="6" opacity="0.7"/>
+    <text x="20" y="180" font-family="Trebuchet MS, sans-serif" font-size="22" fill="#ca9e07">225/45 R18</text>
+    <text x="20" y="28" font-family="Trebuchet MS, sans-serif" font-size="28" fill="#ca9e07" font-weight="700">SPORT</text>
+  </g>
+</svg>
